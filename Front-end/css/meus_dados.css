@@ -1,0 +1,42 @@
+body {
+            background-color: #d9d9d9;
+        }
+
+        .top-bar {
+            background-color: #123e91;
+            color: white;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .label {
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .value {
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .content {
+            padding: 60px 80px;
+            min-height: calc(100vh - 70px)
+        }
+
+        .btn-novo {
+            background-color: #123e91;
+            color: white;
+            padding: 8px 25px;
+            border-radius: 6px;
+        }
+
+        .btn-voltar {
+            position: absolute;
+            bottom: 0;
+            right: 40px;
+        }

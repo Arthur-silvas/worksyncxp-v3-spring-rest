@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    
+    <link rel="stylesheet" href="bootstrap-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Barra superior -->
+    <header class="SystemColor text-white py-3 shadow-sm">
+        <div class="container">
+            <h4 class="mb-0" id="titulo">Cadastro de Funcionário</h4>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        
+        <!-- Card de cadastro -->
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                
+                <form>
+                    <!-- Dados Pessoais -->
+                    <h5 class="mb-4">Dados Pessoais</h5>
+                    
+                    <div class="row g-3 mb-4">
+                        
+                        <div class="col-12 col-md-6">
+                            <label for="nome" class="form-label fw-semibold">Nome Completo</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="dataNascimento" class="form-label fw-semibold">Data de Nascimento</label>
+                            <input type="date" class="form-control" id="dataNascimento" required>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="rg" class="form-label fw-semibold">RG</label>
+                            <input type="text" class="form-control" id="rg" required>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="cpf" class="form-label fw-semibold">CPF</label>
+                            <input type="text" class="form-control" id="cpf" required>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="telefone" class="form-label fw-semibold">Telefone</label>
+                            <input type="tel" class="form-control" id="telefone" required>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="email" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="endereco" class="form-label fw-semibold">Endereço</label>
+                            <input type="text" class="form-control" id="endereco" required>
+                        </div>
+
+                    </div>
+
+                    <!-- Dados Profissionais -->
+                    <h5 class="mb-4 mt-5">Dados Profissionais</h5>
+
+                    <div class="row g-3 mb-4">
+                        
+                        <div class="col-12 col-md-6">
+                            <label for="registroExame" class="form-label fw-semibold">Registro de Exame</label>
+                            <select class="form-select" id="registroExame" required>
+                                <option selected disabled value="">Selecione...</option>
+                                <option>Exame Admissional</option>
+                                <option>Exame Periódico</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="cargo" class="form-label fw-semibold">Cargo</label>
+                            <select class="form-select" id="cargo" required>
+                                <option selected disabled value="">Selecione...</option>
+                                <!-- LISTA DE OPÇÕES VEM DO BACK-END -->
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Botão Finalizar -->
+                    <div class="text-end mt-4">
+                        <button type="submit" class="btn btn-success btn-lg px-5">
+                            Finalizar Cadastro
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-3 mt-auto border-top">
+        <div class="container">
+            <div class="d-flex justify-content-end">
+                <button class="btn btn-secondary px-4" onclick="history.back()">
+                    Voltar
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Js/cadastro.js"></script>
+</body>
+</html>

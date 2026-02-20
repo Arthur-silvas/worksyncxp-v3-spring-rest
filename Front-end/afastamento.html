@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afastamento</title>
+
+    <link rel="stylesheet" href="bootstrap-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/afastamento.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Barra superior -->
+    <header class="SystemColor text-white py-3 shadow-sm">
+        <div class="container">
+            <h4 class="mb-0">Afastamento</h4>
+        </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="container my-5">
+
+        <!-- Card de solicitação -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+                
+                <div class="row g-4">
+                    
+                    <!-- Tipo de afastamento -->
+                    <div class="col-12 col-md-4">
+                        <label for="tipoAfastamento" class="form-label fw-semibold">
+                            Tipo de Afastamento
+                        </label>
+                        <select id="tipoAfastamento" class="form-select">
+                            <option selected>Selecione...</option>
+                            <option>Férias</option>
+                            <option>Licença Médica</option>
+                            <option>Licença Maternidade</option>
+                            <option>Outros</option>
+                        </select>
+                    </div>
+
+                    <!-- Datas -->
+                    <div class="col-12 col-md-8">
+                        <div class="card bg-primary bg-opacity-10 border-primary">
+                            <div class="card-body">
+                                <div class="row g-3">
+                                    
+                                    <div class="col-12 col-sm-6">
+                                        <label for="dataInicial" class="form-label fw-semibold">
+                                            Data Inicial
+                                        </label>
+                                        <input 
+                                            type="date" 
+                                            id="dataInicial" 
+                                            class="form-control"
+                                        >
+                                    </div>
+
+                                    <div class="col-12 col-sm-6">
+                                        <label for="dataFinal" class="form-label fw-semibold">
+                                            Data Final
+                                        </label>
+                                        <input 
+                                            type="date" 
+                                            id="dataFinal" 
+                                            class="form-control"
+                                        >
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Botão solicitar -->
+                <div class="text-end mt-4">
+                    <button class="SystemColor btn btn-solicitar px-4">
+                        Solicitar Afastamento
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Tabela de solicitações -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0">Histórico de Solicitações</h5>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Meu ID</th>
+                                <th>Classificação</th>
+                                <th>Data de Início</th>
+                                <th>Data Final</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-afastamentos">
+                            <!-- LINHAS VÊM DO BACKEND -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botões -->
+        <div class="d-flex justify-content-end gap-3">
+            <button class="btn btn-success px-4">
+                Aprovar
+            </button>
+            <a href="tela_inicial.html" class="btn btn-secondary px-4">
+                Voltar
+            </a>
+        </div>
+
+    </main>
+    <script src="Js/afatamento.js"></script>
+</body>
+</html>

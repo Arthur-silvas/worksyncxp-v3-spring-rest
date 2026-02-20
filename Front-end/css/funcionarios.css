@@ -1,0 +1,16 @@
+body{
+    background-color: #d9d9d9;
+}
+
+
+        .SystemColor{
+            background-color: #123e91;
+            color: white;
+        }
+
+        .content {
+            padding: 40px 60px;
+            min-height: calc(100vh - 70px);
+            display: flex;
+            flex-direction: column;
+        }

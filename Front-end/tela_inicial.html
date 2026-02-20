@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela Inicial</title>
+
+    <!-- Bootstrap-->
+    <link href="bootstrap-dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link href="css/tela_inicial.css" rel="stylesheet"> 
+</head>
+<body>
+    <main class="d-flex">
+        <!-- Sidebar -->
+        <aside class="bg-dark col-lg-2 col-md-3 min-vh-100 p-4">
+            <nav class="d-flex flex-column gap-3">
+                <a href="meus_dados.html" class="btn btn-outline-secondary p-3 text-start">
+                    Meus dados
+                </a>
+                <a href="logs.html" class="btn btn-outline-secondary p-3 text-start">
+                    Logs
+                </a>
+                <a href="afastamento.html" class="btn btn-outline-secondary p-3 text-start">
+                    Afastamento
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <section class="bg-light flex-fill">
+            <div class="container py-5">
+                <!-- Título -->
+                <div class="text-center mb-5" style="margin-left: 23%;">
+                    <h1 class="typing" style="color: black; font-family: 'Courier New', Courier, monospace; "> Seja bem-vindo ao WorkSyncXP</h1>
+                </div>
+
+                <!-- Grid de botões principais -->
+                <div class="row g-4 justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="funcionarios.html" class="btn btn-secondary w-100 py-4 fs-5">
+                            Quadro de funcionários
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="cargo_funcao.html" class="btn btn-secondary w-100 py-4 fs-5">
+                            Cargos e funções
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="relatorio.html" class="btn btn-secondary w-100 py-4 fs-5">
+                            Relatório
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="data_hora.html" class="btn btn-secondary w-100 py-4 fs-5">
+                            Registro de ponto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

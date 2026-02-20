@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório</title>
+
+    <link rel="stylesheet" href="bootstrap-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/relatorio.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Barra superior -->
+    <header class="SystemColor text-white py-3 shadow-sm">
+        <div class="container">
+            <h4 class="mb-0">Relatório</h4>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- Card de novo relatório -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+                
+                <h5 class="mb-4">Registrar Nova Ocorrência</h5>
+
+                <form>
+                    <div class="mb-3">
+                        <label for="assunto" class="form-label fw-semibold">Assunto</label>
+                        <input 
+                            type="text" 
+                            class="form-control" 
+                            id="assunto" 
+                            placeholder="Assunto a tratar"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="ocorrencia" class="form-label fw-semibold">Descrição da Ocorrência</label>
+                        <textarea 
+                            class="form-control" 
+                            id="ocorrencia" 
+                            rows="6"
+                            placeholder="Digite aqui sua ocorrência..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="text-end">
+                        <button type="submit" class="SystemColor btn btn-registra px-4">
+                            Registrar
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <!-- Tabela de relatórios -->
+        <div class="card shadow-sm">
+            <div class="card-header bg-white">
+                <h5 class="mb-0">Histórico de Relatórios</h5>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Meu ID</th>
+                                <th>Meus relatórios</th>
+                                <th>Data de Geração</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaRelatorios">
+                            <!-- LINHAS VÊM DO BACKEND -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-3 mt-auto border-top">
+        <div class="container">
+            <div class="d-flex justify-content-end">
+                <a href="tela_inicial.html" class="btn btn-secondary px-4">
+                    Voltar
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="Js/relatorio.js"></script>
+</body>
+</html>

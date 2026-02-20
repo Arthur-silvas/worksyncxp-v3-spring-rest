@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargo e Função</title>
+
+    <link rel="stylesheet" href="bootstrap-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cargo_funcao.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Barra superior -->
+    <header class="SystemColor py-3 shadow-sm">
+        <div class="container">
+            <h4 class="mb-0">Cargo e Função</h4>
+        </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="container my-5">
+
+        <!-- Card de hierarquia -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+                <h5 class="card-title mb-3">Hierarquia da nossa empresa:</h5>
+                <p class="fs-5 mb-0" id="hierarquia-backend">
+                    <!-- VEM DO BACKEND -->
+                    Gerente → Gestor(a) → Secretário(a) → Funcionário 
+                </p>
+            </div>
+        </div>
+
+        <!-- Card de pesquisa -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+                
+                <form class="row g-3 align-items-end">
+                    
+                    <div class="col-12 col-md-7">
+                        <label for="pesquisaCargo" class="form-label fw-semibold">
+                            Pesquisar por cargo:
+                        </label>
+                        <input
+                            type="text"
+                            id="pesquisaCargo"
+                            class="form-control"
+                            placeholder="Digite o cargo..."
+                        >
+                    </div>
+
+                    <div class="col-12 col-md-3">
+                        <button type="submit" class="btn btn-dark w-100">
+                            Pesquisar
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+        <!-- Tabela de cargos -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0">Lista de Cargos e Funções</h5>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>ID</th>
+                                <th>Cargo</th>
+                                <th>Função</th>
+                                <th>Nível de Acesso</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaCargos">
+                            <!-- LINHAS VÊM DO BACKEND -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botão voltar -->
+        <div class="d-flex justify-content-start">
+            <a href="tela_inicial.html" class="btn btn-secondary px-4">
+                Voltar
+            </a>
+        </div>
+
+    </main>
+    <script src="Js/cargo_funcao.js"></script>
+</body>
+</html>

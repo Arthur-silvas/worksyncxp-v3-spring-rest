@@ -1,0 +1,57 @@
+*{
+    color: white; 
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    background-color: #133f92;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    display: block;
+    
+}
+footer{
+    align-items: end;
+    justify-content: end;
+    background-color: white;
+}
+
+.box{
+    height: 350px;
+    width: 430px;
+    margin: 1%;
+}
+
+.typing{
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: none;    
+}
+
+.typing:nth-child(1){
+    animation: typing 2.5s steps(29, end) 0s
+    forwards, blink 0.5s step-end infinite 0s;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+        border-right: 3px solid #000000;
+
+    }
+    
+    to{
+        width: 29ch;
+        border-right: 3px solid transparent ;
+
+    }
+}
+
+@keyframes blink {
+    50%{
+        border-color: transparent ;
+    }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponto Virtual</title>
+
+    <link rel="stylesheet" href="bootstrap-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/data_hora.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" style="background-color: #123e91; color: white">
+
+    <main class="flex-fill">
+        <div class="container py-5">
+            
+            <!-- Card principal -->
+            <div class="card bg-white bg-opacity-10 border-light shadow-lg" style="color: white;">
+                <div class="card-body p-5">
+                    
+                    <!-- Título -->
+                    <h2 class="text-center mb-5">Registro de Ponto</h2>
+
+                    <!-- Campos do formulário -->
+                    <div class="row g-4 mb-4">
+                        
+                        <!-- Horário de entrada -->
+                        <div class="col-12 col-md-4">
+                            <label for="horaEntrada" class="form-label fw-semibold">
+                                Horário de Entrada
+                            </label>
+                            <input 
+                                type="time" 
+                                class="form-control form-control-lg" 
+                                id="horaEntrada" 
+                                name="horaEntrada"
+                            >
+                        </div>
+
+                        <!-- Horário de saída -->
+                        <div class="col-12 col-md-4">
+                            <label for="horaSaida" class="form-label fw-semibold">
+                                Horário de Saída
+                            </label>
+                            <input 
+                                type="time" 
+                                class="form-control form-control-lg" 
+                                id="horaSaida" 
+                                name="horaSaida"
+                            >
+                        </div>
+
+                        <!-- Horas trabalhadas (calculado automaticamente) -->
+                        <div class="col-12 col-md-4">
+                            <label for="horaTrabalhada" class="form-label fw-semibold">
+                                Horas Trabalhadas
+                            </label>
+                            <input 
+                                type="text" 
+                                class="form-control form-control-lg" 
+                                id="horaTrabalhada" 
+                                name="horaTrabalhada"
+                                readonly
+                                placeholder="--:--"
+                            >
+                        </div>
+
+                    </div>
+
+                    <!-- Botão finalizar -->
+                    <div class="text-center">
+                        <button class="btn btn-light btn-lg px-5">
+                            Finalizar Expediente
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-3 mt-auto">
+        <div class="container">
+            <div class="d-flex justify-content-end">
+                <a href="tela_inicial.html" class="btn btn-secondary px-4">
+                    Voltar
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="Js/data_hora.js"></script>
+</body>
+</html>

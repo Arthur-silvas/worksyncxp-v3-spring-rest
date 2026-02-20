@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - WorkSyncXP</title>
+
+    <link href="bootstrap-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+    <main class="d-flex justify-content-center align-items-center flex-fill">
+        
+        <div class="card shadow-lg" style="max-width: 500px; width: 100%;">
+            <div class="card-body p-5">
+                
+                <!-- Logo -->
+                <div class="text-center mb-4">
+                    <img src="imagem/LoginImg.png" alt="WorkSyncXP" class="img-fluid" style="max-width: 250px;">
+                </div>
+
+                <!-- Formulário -->
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold">E-mail</label>
+                        <input 
+                            type="email" 
+                            class="form-control form-control-lg" 
+                            id="email" 
+                            placeholder="seu@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="cpf" class="form-label fw-semibold">CPF</label>
+                        <input 
+                            type="text" 
+                            class="form-control form-control-lg" 
+                            id="cpf" 
+                            placeholder="000.000.000-00"
+                            required
+                        >
+                    </div>
+
+                    <div class="d-grid">
+                        <button class="btn btn-primary btn-lg" type="submit">
+                            Entrar
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer com botão Novo Cadastro -->
+    <footer class="bg-white py-3 border-top">
+        <div class="container">
+            <div class="d-flex justify-content-end">
+                <a href="cadastro.html" class="btn btn-outline-primary px-4">
+                    Novo Cadastro
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+<script src="js/login.js"></script>
+</body>
+</html>
